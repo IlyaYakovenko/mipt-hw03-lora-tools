@@ -498,4 +498,3 @@
 {"id": "t_0498", "calls": [{"name": "is_perfect_square", "arguments": {"num": 144}}]}
 {"id": "t_0499", "calls": [{"name": "asoy", "arguments": {"year": 2008}}, {"name": "kompas_search", "arguments": {"limit": 15, "page": 1, "command": "2008"}}]}
 {"id": "t_0500", "calls": [{"name": "find_first_non_repeating_char", "arguments": {"s": "balloon"}}, {"name": "generate_random_string", "arguments": {"length": 5, "uppercase": false, "lowercase": false, "digits": true, "special_chars": true}}]}
-
